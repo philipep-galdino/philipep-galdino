@@ -13,8 +13,8 @@ Most of my AI work is less magic than it sounds. Getting a model to read a messy
 
 
 #### 🌱 Things I am currently working on: 
-- AI agents for a law firm, handling WhatsApp intake and case updates (the lawyers still approve every message)
-- CMEasy, a sterilization tracking platform for dental schools, with my friend Victor
+- AI agents for a law firm, handling WhatsApp intake and case updates
+- CMEasy, a sterilization tracking platform for dental schools
 - LookGen AI, a virtual try-on app where you see clothes on your own photo before buying
 - My own self-hosted AI lab on an old laptop, so I actually get what's going on under the hood
 
